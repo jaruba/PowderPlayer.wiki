@@ -1,5 +1,11 @@
 # Building Powder Player
 
+**!!!** Notes:
+
+- cloning might take a very long time due to some very large files that have been recently removed from the repo
+
+- in order to be able to use vlc instead of the internal player you will also need to add the vlc executable in the same folder with ``WebChimera.js.node``
+
 ## Windows
 
 ### Requirements
@@ -20,9 +26,11 @@
 
 - ``npm install``
 
+- Optional: edit ``package.json`` and add ``--d3d9 --disable-d3d11`` to the chromium args. *On Windows the Player is not fully compatible with Direct3D 11*
+
 - Unpack ``NW.js v0.12.2`` in the same folder
 
-- Unpack ``VLC 2.2.1`` (the entire contents of the archive, including ``vlc.exe``) in ``node_modules/pw-wcjs-player/node_modules/wcjs-renderer/node_modules/webchimera.js/build/Release/`` (where ``WebChimera.js.node`` is)
+- Unpack ``VLC 2.2.1`` in ``node_modules/pw-wcjs-player/node_modules/wcjs-renderer/node_modules/webchimera.js/build/Release/`` (where ``WebChimera.js.node`` is)
 
 - Run ``nw.exe``
 
