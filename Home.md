@@ -61,9 +61,7 @@
 
 ### Requirements
 
-- for apt based distros:
-
-    $ sudo apt-get install build-essential cmake libvlc-dev
+- for apt based distros: ``$ sudo apt-get install build-essential cmake libvlc-dev``
 
 - [NW.js v0.12.2 - Linux 32bit](http://dl.nwjs.io/v0.12.2/nwjs-v0.12.2-linux-ia32.tar.gz)
 
