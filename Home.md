@@ -29,7 +29,7 @@
 
 ***
 
-## OS X
+## Mac OS X
 
 ### Requirements
 
@@ -40,6 +40,34 @@
 - [NW.js v0.12.2 - OSX 64bit](http://dl.nwjs.io/v0.12.2/nwjs-v0.12.2-osx-x64.zip)
 
 - [VLC 2.2.1 - OSX 64bit (includes AVI file fix)](https://github.com/RSATom/WebChimera.js/releases/download/v.0.1.3/libvlc_2.2.1_mac.zip)
+
+### Instructions
+
+- ``git clone --recursive https://github.com/jaruba/PowderPlayer.git``
+
+- ``cd PowderPlayer``
+
+- ``npm install``
+
+- Unpack ``NW.js v0.12.2`` in the same folder
+
+- Unpack ``VLC 2.2.1`` in ``node_modules/pw-wcjs-player/node_modules/wcjs-renderer/node_modules/WebChimera.js/build/Release/`` (where ``WebChimera.js.node`` is)
+
+- Run ``nwjs``
+
+***
+
+## Linux
+
+### Requirements
+
+for apt based distros:
+
+    $ sudo apt-get install build-essential cmake libvlc-dev
+
+- [NW.js v0.12.2 - Linux 32bit](http://dl.nwjs.io/v0.12.2/nwjs-v0.12.2-linux-ia32.tar.gz)
+
+- [VLC v2.2.1 - Linux 32bit](http://linux.softpedia.com/get/Multimedia/Video/VLC-2608.shtml)
 
 ### Instructions
 
