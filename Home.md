@@ -61,7 +61,7 @@
 
 ### Requirements
 
-for apt based distros:
+- for apt based distros:
 
     $ sudo apt-get install build-essential cmake libvlc-dev
 
