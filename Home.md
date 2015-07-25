@@ -8,7 +8,7 @@
 
 - [CMake](http://www.cmake.org/)
 
-- [NW.js v0.12.2 - Win 32bit](http://nwjs.io/)
+- [NW.js v0.12.2 - Win 32bit](http://dl.nwjs.io/v0.12.2/nwjs-v0.12.2-win-ia32.zip)
 
 - [VLC 2.2.1 - Win 32bit (includes AVI file fix)](http://powder.media/vlc_2.2.1_win_ia32_with_avi_fix.zip)
 
@@ -37,7 +37,7 @@
 
 - [CMake](http://www.cmake.org/)
 
-- [NW.js v0.12.2 - OSX 64bit](http://nwjs.io/)
+- [NW.js v0.12.2 - OSX 64bit](http://dl.nwjs.io/v0.12.2/nwjs-v0.12.2-osx-x64.zip)
 
 - [VLC 2.2.1 - OSX 64bit (includes AVI file fix)](https://github.com/RSATom/WebChimera.js/releases/download/v.0.1.3/libvlc_2.2.1_mac.zip)
 
