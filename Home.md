@@ -6,9 +6,11 @@
 
 ### Instructions
 
-- Download [the master branch](https://github.com/jaruba/PowderPlayer/archive/master.zip) and unpack
+- ``git clone --recursive https://github.com/jaruba/PowderPlayer.git``
 
-- Open a command prompt in the same folder and do ``npm install``
+- ``cd PowderPlayer``
+
+- ``npm install``
 
 - Download [NW.js v0.12.2 - Win 32bit](http://nwjs.io/), unpack it in the same folder
 
