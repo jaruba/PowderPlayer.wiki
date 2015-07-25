@@ -1,8 +1,12 @@
-## Building on Windows
+# Building Powder Player
+
+## Windows
 
 ### Requirements
 
 - [Visual Studio Community 2013](http://go.microsoft.com/fwlink/?LinkId=517284)
+
+- [CMake](http://www.cmake.org/)
 
 - [NW.js v0.12.2 - Win 32bit](http://nwjs.io/)
 
@@ -21,3 +25,32 @@
 - Unpack ``VLC 2.2.1`` (the entire contents of the archive, including ``vlc.exe``) in ``node_modules/pw-wcjs-player/node_modules/wcjs-renderer/node_modules/webchimera.js/build/Release/`` (where ``WebChimera.js.node`` is)
 
 - Run ``nw.exe``
+
+
+***
+
+## OS X
+
+### Requirements
+
+- [Apple XCode](https://developer.apple.com/downloads/index.action)
+
+- [CMake](http://www.cmake.org/)
+
+- [NW.js v0.12.2 - OSX 64bit](http://nwjs.io/)
+
+- [VLC 2.2.1 - OSX 64bit (includes AVI file fix)](https://github.com/RSATom/WebChimera.js/releases/download/v.0.1.3/libvlc_2.2.1_mac.zip)
+
+### Instructions
+
+- ``git clone --recursive https://github.com/jaruba/PowderPlayer.git``
+
+- ``cd PowderPlayer``
+
+- ``npm install``
+
+- Unpack ``NW.js v0.12.2`` in the same folder
+
+- Unpack ``VLC 2.2.1`` in ``node_modules/pw-wcjs-player/node_modules/wcjs-renderer/node_modules/WebChimera.js/build/Release/`` (where ``WebChimera.js.node`` is)
+
+- Run ``nwjs``
