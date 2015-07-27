@@ -14,9 +14,7 @@
 
 - [CMake](http://www.cmake.org/)
 
-- [NW.js v0.12.2 - Win 32bit](http://dl.nwjs.io/v0.12.2/nwjs-v0.12.2-win-ia32.zip)
-
-- [VLC 2.2.1 - Win 32bit (includes AVI file fix)](http://powder.media/vlc_2.2.1_win_ia32_with_avi_fix.zip)
+- Grunt: ``npm install -g grunt-cli``
 
 ### Instructions
 
@@ -26,12 +24,9 @@
 
 - ``npm install``
 
-- Unpack ``NW.js v0.12.2`` in the same folder
+- ``grunt setup``
 
-- Unpack ``VLC 2.2.1`` in ``node_modules/pw-wcjs-player/node_modules/wcjs-renderer/node_modules/webchimera.js/build/Release/`` (where ``WebChimera.js.node`` is)
-
-- Run ``nw.exe``
-
+- ``xcopy ".\cache\0.12.2\win32" ".\" /s /e``
 
 ***
 
@@ -59,8 +54,6 @@
 
 - Unpack ``VLC 2.2.1`` in ``node_modules/pw-wcjs-player/node_modules/wcjs-renderer/node_modules/WebChimera.js/build/Release/`` (where ``WebChimera.js.node`` is)
 
-- Run ``nwjs``
-
 ***
 
 ## Linux
@@ -84,5 +77,3 @@
 - Unpack ``NW.js v0.12.2`` in the same folder
 
 - Unpack ``VLC 2.2.1`` in ``node_modules/pw-wcjs-player/node_modules/wcjs-renderer/node_modules/WebChimera.js/build/Release/`` (where ``WebChimera.js.node`` is)
-
-- Run ``nwjs``
