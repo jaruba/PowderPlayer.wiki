@@ -64,8 +64,6 @@
 
 - [NW.js v0.12.2 - Linux 32bit](http://dl.nwjs.io/v0.12.2/nwjs-v0.12.2-linux-ia32.tar.gz)
 
-- [VLC v2.2.1 - Linux 32bit](http://linux.softpedia.com/get/Multimedia/Video/VLC-2608.shtml)
-
 ### Instructions
 
 - ``git clone --recursive https://github.com/jaruba/PowderPlayer.git``
@@ -75,5 +73,3 @@
 - ``npm install``
 
 - Unpack ``NW.js v0.12.2`` in the same folder
-
-- Unpack ``VLC 2.2.1`` in ``node_modules/pw-wcjs-player/node_modules/wcjs-renderer/node_modules/WebChimera.js/build/Release/`` (where ``WebChimera.js.node`` is)
