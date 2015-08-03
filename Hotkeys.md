@@ -6,7 +6,7 @@ This is the official list of hotkeys for Powder Player.
 
 ``Space`` : Pause or play movie
 
-``CTRL`` + ``Arrow Up`` / ``Arrow Down`` : Volume
+``Ctrl`` + ``Arrow Up`` / ``Arrow Down`` : Volume
 
 ### Mouse Actions
 
@@ -56,11 +56,15 @@ This is the official list of hotkeys for Powder Player.
 
 ``Ctrl`` + ``H`` : Hide / unhide controls
 
+``Ctrl`` + ``S`` : Scan server for episodes
+
 ``N`` : Play next movie from playlist
 
 ### Subtitles
 
 ``Alt`` + ``Arrow Up`` / ``Arrow Down`` : Change Subtitle Size
+
+``Shift`` + ``Arrow Up`` / ``Arrow Down`` : Move Subtitles Up / Down on the Screen
 
 ``G`` / ``H`` : Decrease / increase subtitle delay
 
