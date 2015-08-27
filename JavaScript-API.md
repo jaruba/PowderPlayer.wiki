@@ -3,7 +3,7 @@
 powGlobals
 --
 
-Keeps additional data about the current playing video and playlist for ease of access. All data is removed if the playlist is changed (and in some circumstances on playlist item change too).
+Keeps additional data about the current playing video and playlist for ease of access. Some of these parameters are not always available as this object is reset and repopulated on playlist change (and sometimes even on playlist item change).
 
 <br/>
 **``powGlobals.current``**: sub-object that holds parameters regarding the currently playing video.
