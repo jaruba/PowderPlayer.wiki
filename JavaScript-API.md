@@ -104,7 +104,7 @@ torrent
 
 * ``engine.kill(engine)``: send the ``powGlobals.torrent.engine`` object or any ``peerflix`` object to it in order to destroy the instance and remove all the files asynchronously
 
-* ``flood.pause()``: pauses flooding (starts download speed pulsing), this drastically reduces download speed by downloading only with the minimum required for continual streaming or a decent download speed for non-video torrents, this prevents network flooding.
+* ``flood.pause()``: pauses flooding (starts download speed pulsing), drastically reduces download speed by downloading only with the minimum required for continual streaming or a decent download speed for non-video torrents, this prevents network flooding.
 
 * ``flood.start()``: permits network flooding (stops download speed pulsing), this will download with the maximum speed available.
 
