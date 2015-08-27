@@ -4,7 +4,7 @@
 
 - cloning might take a very long time due to some very large files that have been recently removed from the repo
 
-- in order to be able to use vlc instead of the internal player you will also need to add the vlc executable in the same folder with ``WebChimera.js.node``
+- in order to be able to use vlc instead of the internal player you will also need to add the vlc executable in the same folder with ``WebChimera.js.node`` (required only on Windows)
 
 ## Windows
 
