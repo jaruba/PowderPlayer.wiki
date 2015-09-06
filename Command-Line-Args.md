@@ -11,3 +11,16 @@ This will start Powder Player in fullscreen mode, playing a typical ``peerflix``
 * ``--fs``: Start in Fullscreen Mode
 
 * ``--sub-file``: Load a Custom Subtitle File
+
+* ``--dlna``: Starts the player in DLNA Casting Mode
+
+* ``--silent``: Starts the player in Silent Mode (no GUI, it downloads the torrent files, seeds for 1 minute after finishing, then closes itself)
+
+* ``--agent-img``: URL or absolute path to your app's logo (this will add the logo as a watermark over the video)
+
+* ``--agent-name``: The name of your app (shown when hovering the logo)
+
+* ``--agent-url``: URL to open when clicking your app's logo
+
+* ``--agent-background``: Hex value for the color that will be used as the watermark's background (ie: `#000000`, `#ffffff`) *default is `transparent`*
+
