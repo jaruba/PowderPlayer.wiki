@@ -58,7 +58,7 @@ Keeps additional data about the current playing video and playlist for ease of a
 
 * ``lists.files[i].index``: index pointing to the file at ``torrent.engine.files[i]``
 
-* ``lists.files[i].isVideo``: returns `true` if the file is a video, `false` otherwise
+* ``lists.files[i].isMedia``: returns `true` if the file is a video or audio, `false` otherwise
 
 * ``lists.files[i].lastDownload``: percent downloaded from the file (`0` to `100`)
 
@@ -78,17 +78,21 @@ Keeps additional data about the current playing video and playlist for ease of a
 * ``lists.files[i].pieces.last``: position of last piece in the torrent
 
 <br/>
-**``powGlobals.lists.videos``**: array of video files and additional information about them
+**``powGlobals.lists.media``**: array of video files and additional information about them
 
-* ``lists.videos[i].byteLength``: file size in bytes
+* ``lists.media[i].byteLength``: file size in bytes
 
-* ``lists.videos[i].filename``: 
+* ``lists.media[i].filename``: 
 
-* ``lists.videos[i].index``: index pointing to the file at ``powGlobals.lists.files[i]``
+* ``lists.media[i].index``: index pointing to the file at ``powGlobals.lists.files[i]``
 
-* ``lists.videos[i].lastSent``: last percent sent to player (for the cache bar, from `0.0` to `1.0`)
+* ``lists.media[i].lastSent``: last percent sent to player (for the cache bar, from `0.0` to `1.0`)
 
-* ``lists.videos[i].path``: absolute path to the file on disk
+* ``lists.media[i].path``: absolute path to the file on disk
+
+* ``lists.media[i].isVideo``: boolean, true means it's a video file
+
+* ``lists.media[i].isAudio``: boolean, true means it's an audio file
 
 <br/>
 player
