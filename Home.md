@@ -38,7 +38,7 @@
 
 - [CMake](http://www.cmake.org/)
 
-- [NW.js v0.12.2 - OSX 64bit](http://dl.nwjs.io/v0.12.2/nwjs-v0.12.2-osx-x64.zip)
+- [NW.js v0.12.3 - OSX 64bit](http://dl.nwjs.io/v0.12.3/nwjs-v0.12.3-osx-x64.zip)
 
 - [VLC 2.2.1 - OSX 64bit (includes AVI file fix)](https://github.com/RSATom/WebChimera.js/releases/download/v.0.1.3/libvlc_2.2.1_mac.zip)
 
@@ -50,7 +50,7 @@
 
 - ``npm install``
 
-- Unpack ``NW.js v0.12.2`` in the same folder
+- Unpack ``NW.js v0.12.3`` in the same folder
 
 - Unpack ``VLC 2.2.1`` in ``node_modules/pw-wcjs-player/node_modules/wcjs-renderer/node_modules/WebChimera.js/build/Release/`` (where ``WebChimera.js.node`` is)
 
@@ -62,7 +62,7 @@
 
 - for apt based distros: ``$ sudo apt-get install build-essential cmake libvlc-dev``
 
-- [NW.js v0.12.2 - Linux 32bit](http://dl.nwjs.io/v0.12.2/nwjs-v0.12.2-linux-ia32.tar.gz)
+- [NW.js v0.12.3 - Linux 64bit](http://dl.nwjs.io/v0.12.3/nwjs-v0.12.3-linux-x64.tar.gz)
 
 ### Instructions
 
@@ -72,4 +72,4 @@
 
 - ``npm install``
 
-- Unpack ``NW.js v0.12.2`` in the same folder
+- Unpack ``NW.js v0.12.3`` in the same folder
