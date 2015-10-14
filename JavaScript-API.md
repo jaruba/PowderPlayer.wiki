@@ -68,6 +68,8 @@ Keeps additional data about the current playing video and playlist for ease of a
 
 * ``lists.files[i].vIndex``: index pointing to the file at ``powGlobals.lists.videos[i]``
 
+* ``lists.files[i].parts``: array of sequential downloaded parts (available only when the torrent has media files)
+
 <br/>
 **``powGlobals.lists.files[i].pieces``**: 
 
@@ -266,4 +268,3 @@ utils
 * ``parser(str).episode()``: returns the episode from the filename/path as an integer
 
 * ``parser(str).cleanName()``: rigorously cleans the filename (without removing the extension)
-
