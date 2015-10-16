@@ -18,9 +18,9 @@
 
 ### Linux
 
-- For the moment, you will also need to have VLC installed: ``$ sudo apt-get vlc``
-
 - [NW.js v0.12.3 - Linux 64bit](http://dl.nwjs.io/v0.12.3/nwjs-v0.12.3-linux-x64.tar.gz)
+
+- For the moment, you will also need to have VLC installed: ``$ sudo apt-get vlc``
 
 ## Cross-platform Instructions
 
