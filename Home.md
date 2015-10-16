@@ -10,37 +10,7 @@
 
 ### Requirements
 
-- [Visual Studio Community 2013](http://go.microsoft.com/fwlink/?LinkId=517284)
-
-- [CMake](http://www.cmake.org/)
-
-- Grunt: ``npm install -g grunt-cli``
-
-### Instructions
-
-- ``git clone --recursive https://github.com/jaruba/PowderPlayer.git``
-
-- ``cd PowderPlayer``
-
-- ``npm install``
-
-- ``grunt setup``
-
-- ``xcopy ".\cache\0.12.2\win32" ".\" /s /e``
-
-***
-
-## Mac OS X
-
-### Requirements
-
-- [Apple XCode](https://developer.apple.com/downloads/index.action)
-
-- [CMake](http://www.cmake.org/)
-
-- [NW.js v0.12.3 - OSX 64bit](http://dl.nwjs.io/v0.12.3/nwjs-v0.12.3-osx-x64.zip)
-
-- [VLC 2.2.1 - OSX 64bit (includes AVI file fix)](https://github.com/RSATom/WebChimera.js/releases/download/v.0.1.3/libvlc_2.2.1_mac.zip)
+- [NW.js v0.12.3 - Win 32bit](http://dl.nwjs.io/v0.12.3/nwjs-v0.12.3-win-ia32.zip)
 
 ### Instructions
 
@@ -52,7 +22,23 @@
 
 - Unpack ``NW.js v0.12.3`` in the same folder
 
-- Unpack ``VLC 2.2.1`` in ``node_modules/pw-wcjs-player/node_modules/wcjs-renderer/node_modules/WebChimera.js/build/Release/`` (where ``WebChimera.js.node`` is)
+***
+
+## Mac OS X
+
+### Requirements
+
+- [NW.js v0.12.3 - OSX 64bit](http://dl.nwjs.io/v0.12.3/nwjs-v0.12.3-osx-x64.zip)
+
+### Instructions
+
+- ``git clone --recursive https://github.com/jaruba/PowderPlayer.git``
+
+- ``cd PowderPlayer``
+
+- ``npm install``
+
+- Unpack ``NW.js v0.12.3`` in the same folder
 
 ***
 
@@ -60,7 +46,7 @@
 
 ### Requirements
 
-- for apt based distros: ``$ sudo apt-get install build-essential cmake libvlc-dev``
+- For the moment, you will also need to have VLC installed: ``$ sudo apt-get vlc``
 
 - [NW.js v0.12.3 - Linux 64bit](http://dl.nwjs.io/v0.12.3/nwjs-v0.12.3-linux-x64.tar.gz)
 
