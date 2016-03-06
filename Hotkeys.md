@@ -8,6 +8,8 @@ This is the official list of hotkeys for Powder Player.
 
 ``Ctrl`` + ``Arrow Up`` / ``Arrow Down`` : Volume
 
+``B`` : Change audio track
+
 ### Mouse Actions
 
 ``Click`` : Pause or play movie
