@@ -37,3 +37,44 @@ Will identify the search tag as a valid category, and will start the feed from t
 ```
 
 In this case we will receive a search feed for the keyword "tananana". It is identified as a search term for "Tune In" because it was not detected as a valid category.
+
+### Examples
+
+```
+.imdb
+```
+
+plays IMDB's trailer feed. (does not support search)
+
+```
+.yt [search-terms]
+```
+
+searches for `[search-terms]` on YouTube.
+
+```
+.scloud [search-terms]
+```
+
+searches Soundcloud for tracks/mixes.
+
+
+```
+.bestyt
+```
+
+feed from Best of YouTube, a website collecting all the best / most interesting videos on YouTube.
+
+```
+.nfb popular
+```
+
+feed for the most popular videos from NFB (National Film Board of Canada) [short films]
+
+```
+.cgi popular
+```
+
+feed for the most popular videos from CGMeetUp. [animated short films]
+
+_These are just some examples, there are many other amazing plugins._
