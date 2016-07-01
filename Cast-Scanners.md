@@ -14,6 +14,6 @@ If you are scanning for DLNA Devices, keep in mind that you can also change the 
 
 This option was created due to the great number of different DLNA devices on the market in order to give more flexibility to DLNA Scanning.
 
-Another interesting thing to note is that every time you successfully discover a DLNA device, it's address is saved and tested for automatically every time you scan for DLNA.
+Another interesting thing to note is that every time you successfully discover a DLNA device, it's address is saved and checked for automatically every time you scan for DLNA.
 
 This does not mean that finding your device once guarantees fast discovery in the future, as the address can change on the Local Network, what it does mean is that repetitive discovery of the same device increase the chances of successful discovery in the future.
