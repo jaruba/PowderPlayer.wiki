@@ -1,5 +1,3 @@
-## Casting Scanner - Troubleshooting
-
 ### Can't find device
 
 If you can't find the device, it is most certainly a network issue. As such, you should try one of these solutions:
