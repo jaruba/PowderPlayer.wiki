@@ -26,4 +26,4 @@ This setting was created due to the great number of different devices on the mar
 
 Another interesting thing to note is that every time you successfully discover a device, it's address is saved and checked for automatically every time you scan.
 
-This does not mean that finding your device once guarantees fast discovery in the future, as the address can change on the Local Network, what it does mean is that repetitive discovery of the same device increase the chances of successful discovery in the future.
+This does not mean that finding your device once guarantees fast discovery in the future, as the address can change on the Local Network, what it does mean is that repetitive discovery of the same device increases the chances of successful discovery in the future.
