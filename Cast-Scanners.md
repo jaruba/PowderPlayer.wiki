@@ -10,7 +10,7 @@ If you can't find the device, it is most certainly a network issue. As such, you
 
 ### DLNA Only
 
-If you are scanning for DLNA Devices, keep in mind that you can also change the DLNA Finder module (you can select 1 of 3 different modules) in the Main Menu or Player Settings. Changing to a different DLNA Finder might increase the chances of a successful discovery for your situation.
+If you are scanning for DLNA Devices, keep in mind that you can also change the DLNA Finder module (you can select from 3 different modules) in the Main Menu or Player Settings. Changing to a different DLNA Finder might increase the chances of a successful discovery for your situation.
 
 This option was created due to the great number of different DLNA devices on the market in order to give more flexibility to DLNA Scanning.
 
