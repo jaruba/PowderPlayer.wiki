@@ -12,7 +12,7 @@ If you can't find the device, it is most certainly a network issue. As such, you
 
 ### DLNA Only
 
-If you are scanning for DLNA Devices, some discovery issues can also be solved with this trick:
+If you are scanning for DLNA Devices, some discovery issues can also be solved by following these steps:
 - Start scanning by pressing "DLNA" in the Casting Menu
 - Click the "Refresh" button
 - Click the "Back" button
