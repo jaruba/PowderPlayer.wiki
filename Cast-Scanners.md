@@ -12,7 +12,13 @@ If you can't find the device, it is most certainly a network issue. As such, you
 
 ### DLNA Only
 
-If you are scanning for DLNA Devices, a fast way to fix issues (that sometimes works, although I can't explain why) is to start scanning by pressing "DLNA" in the Casting Menu, then click the "Refresh" button, then "Back" and start scanning again by pressing "DLNA" in the Casting Menu again (if it worked you should see the DLNA Device show in the Scanner's Device List).
+If you are scanning for DLNA Devices, some discovery issues can also be solved with this trick:
+- Start scanning by pressing "DLNA" in the Casting Menu
+- Click the "Refresh" button
+- Click the "Back" button
+- Start scanning again by pressing "DLNA" in the Casting Menu again
+
+_If it worked you should see the DLNA Device show in the Scanner's Device List._
 
 Keep in mind that you can also change the DLNA Finder module (you can select from 3 different modules) in the Main Menu or Player Settings. Changing to a different DLNA Finder might increase the chances of a successful discovery for your situation.
 
