@@ -6,7 +6,7 @@ If you can't find the device, it is most certainly a network issue. As such, you
 
 - Restart Router then restart the Casting Device and try again.
 
-- Try changing your IP on the Local Network. (some devices can block your IP periodically by presuming flooded if you wore scanning insistently)
+- Try changing your IP on the Local Network. (some devices can block your IP periodically by presuming it was flooded if you wore scanning insistently)
 
 - Consider buying a new Router, the quality of your router is important for successful discovery.
 
