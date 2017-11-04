@@ -6,7 +6,7 @@ This is the official list of hotkeys for Powder Player.
 
 ``Space`` : Pause or play movie
 
-``Ctrl`` + ``Arrow Up`` / ``Arrow Down`` : Volume
+``Arrow Up`` / ``Arrow Down`` : Volume
 
 ``B`` : Change audio track
 
@@ -51,6 +51,8 @@ This is the official list of hotkeys for Powder Player.
 ``Alt`` + ``Arrow Left`` / ``Arrow Right`` : Short jump (10 seconds)
 
 ``Ctrl`` + ``Arrow Left`` / ``Arrow Right`` : Medium jump (1 minute)
+
+``Arrow Left`` / ``Arrow Right`` : Jump 1.6% of the total video length
 
 ### Playlists and Special Commands
 
