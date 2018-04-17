@@ -20,7 +20,7 @@ If you are scanning for DLNA Devices, some discovery issues can also be solved b
 
 _If it worked you should see the DLNA Device show in the Scanner's Device List._
 
-Keep in mind that you can also change the DLNA Finder module (you can select from 3 different modules) in the Main Menu or Player Settings. Changing to a different Finder module might increase the chances of a successful discovery for your situation.
+**Keep in mind that you can also change the DLNA Finder module** (you can select from 3 different modules) in the Main Menu or Player Settings. Changing to a different Finder module might increase the chances of a successful discovery for your situation.
 
 This setting was created due to the great number of different devices on the market in order to give more flexibility to DLNA Scanning.
 
