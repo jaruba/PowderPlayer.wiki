@@ -57,7 +57,7 @@ and/or
 
 **Can I make Powder always remove the downloaded files when I'm done instead of always asking?**
 
-- Yes, there is a Remove Files setting in the Settings Menu. Although I would personally advise against using it, there may come a time when you will want to keep the contents of a download for future use and forget you previously enabled Remove Files.
+- Yes, there is a Remove Files setting in the Settings Menu and also a Remember Choice tick box when you are being asked if you want to remove the files. Although I would personally advise against using these options, there may come a time when you will want to keep the contents of a download for future use and forget you previously enabled Remove Files.
 
 **The peer port used by Powder is blocked by my router or used by a different application, what do I do?**
 
