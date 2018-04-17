@@ -1,11 +1,11 @@
 ### Jump to Topic
 
-- [Torrent Downloads](https://github.com/jaruba/PowderPlayer/wiki/_new#torrent-downloads)
-- [Subtitles](https://github.com/jaruba/PowderPlayer/wiki/_new#subtitles)
-- [Playlist](https://github.com/jaruba/PowderPlayer/wiki/_new#playlist)
-- [History](https://github.com/jaruba/PowderPlayer/wiki/_new#history)
-- [Player](https://github.com/jaruba/PowderPlayer/wiki/_new#player)
-- [Player](https://github.com/jaruba/PowderPlayer/wiki/_new#casting)
+- [Torrent Downloads](https://github.com/jaruba/PowderPlayer/wiki/Tips-%26-Tricks#torrent-downloads)
+- [Subtitles](https://github.com/jaruba/PowderPlayer/wiki/Tips-%26-Tricks#subtitles)
+- [Playlist](https://github.com/jaruba/PowderPlayer/wiki/Tips-%26-Tricks#playlist)
+- [History](https://github.com/jaruba/PowderPlayer/wiki/Tips-%26-Tricks#history)
+- [Player](https://github.com/jaruba/PowderPlayer/wiki/Tips-%26-Tricks#player)
+- [Player](https://github.com/jaruba/PowderPlayer/wiki/Tips-%26-Tricks#casting)
 
 ***
 
