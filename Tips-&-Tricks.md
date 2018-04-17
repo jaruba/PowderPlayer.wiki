@@ -51,6 +51,10 @@ and/or
 
 - Yes, there is a Speed Limit setting in the Settings Menu.
 
+** Where do I see the files it downloaded from the torrent and other torrent specific data?**
+
+- Right click the player and select "Torrent" > "Torrent Data", this will open the Torrent Dashboard that has all the information regarding the current torrent download.
+
 **Can I make Powder always remove the downloaded files when I'm done instead of always asking?**
 
 - Yes, there is a Remove Files setting in the Settings Menu. Although I would personally advise against using it, there may come a time when you will want to keep the contents of a download for future use and forget you previously enabled Remove Files.
@@ -62,6 +66,10 @@ and/or
 **I want to add my own default trackers list, can I do that in Powder?**
 
 - There is a Default Trackers setting in the Settings Menu, trackers will need to be separated by ";". There is also a suggestion about what default trackers to use that can be [found here](https://www.reddit.com/r/PowderPlayer/comments/6of65i/powder_player_default_torrent_trackers/).
+
+**Can I cast torrents to my phone or tablet through LAN?**
+
+- You sure can, right click on the player and use "Torrent" > "Stream to LAN", a QR Code will appear, scan it with your phone/tablet and open it with any player on your device. For Android devices, we recommend using the Lightning QR app (because it allows you to set a specific app for certain types of links) and open it with VLC for Android.
 
 
 ***
@@ -138,6 +146,22 @@ and/or
 **I don't like the ripple effects in the Player, can they be disabled?**
 
 - There is a Player Ripple Effects setting in the Settings Menu that allows users to disable that effect.
+
+**Does the player have any hotkeys?**
+
+- Yes, many, you can see them all [on this page](https://github.com/jaruba/PowderPlayer/wiki/Hotkeys)
+
+**Does the player have a sleep timer to pause it so the computer can go into sleep mode?**
+
+- Yes, there is a Sleep Timer in the right click menu of the player.
+
+**Does the player have a sleep timer to pause it so the computer can go into sleep mode?**
+
+- Yes, there is a Sleep Timer in the right click menu of the player.
+
+**Can I change audio tracks?**
+
+- Yes, either in the right click menu of the player or in the Settings Menu.
 
 
 ***
