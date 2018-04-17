@@ -12,6 +12,12 @@ This will start Powder Player in fullscreen mode, playing a typical ``peerflix``
 
 * ``--sub-file``: Load a Custom Subtitle File
 
+* ``--get-extended``: Gets Extended Meta Info and Subtitles for HTTP / HTTPS Streams, It Is Recommended You Also Set ``--title``
+
+* ``--no-update-check``: Don't Check for Player Updates
+
+**These command line arguments are currently unavailable for v1.0+:**
+
 * ``--dlna``: Starts the player in DLNA Casting Mode
 
 * ``--silent``: Starts the player in Silent Mode (no GUI, it downloads the torrent files, seeds for 1 minute after finishing, then closes itself)
