@@ -64,6 +64,8 @@ and/or
 - There is a Default Trackers setting in the Settings Menu, trackers will need to be separated by ";". There is also a suggestion about what default trackers to use that can be [found here](https://www.reddit.com/r/PowderPlayer/comments/6of65i/powder_player_default_torrent_trackers/).
 
 
+***
+
 
 ### Subtitles
 
@@ -92,6 +94,8 @@ and/or
 - Use `G` and `H` to change the subtitle delay, alternatively this can also be set from the Settings Menu.
 
 
+***
+
 
 ### Playlist
 
@@ -99,6 +103,12 @@ and/or
 
 - Either Drag & Drop a video/torrent file over the player or use the + button in the Playlist to browse for video/torrent files or add a url/magnet link.
 
+**Can I change the order of playlist items?**
+
+- Yes, by holding click down on them in the Playlist Menu and Dragging them to their new position.
+
+
+***
 
 
 ### History
@@ -111,6 +121,8 @@ and/or
 
 - Yes, there is a Save History setting in the Settings Menu.
 
+
+***
 
 
 ## Player
@@ -127,6 +139,8 @@ and/or
 
 - There is a Player Ripple Effects setting in the Settings Menu that allows users to disable that effect.
 
+
+***
 
 
 ## Casting
