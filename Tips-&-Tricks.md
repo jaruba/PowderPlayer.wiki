@@ -5,7 +5,7 @@
 - [Playlist](https://github.com/jaruba/PowderPlayer/wiki/Tips-%26-Tricks#playlist)
 - [History](https://github.com/jaruba/PowderPlayer/wiki/Tips-%26-Tricks#history)
 - [Player](https://github.com/jaruba/PowderPlayer/wiki/Tips-%26-Tricks#player)
-- [Player](https://github.com/jaruba/PowderPlayer/wiki/Tips-%26-Tricks#casting)
+- [Casting](https://github.com/jaruba/PowderPlayer/wiki/Tips-%26-Tricks#casting)
 
 ***
 
