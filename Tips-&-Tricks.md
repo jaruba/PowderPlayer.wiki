@@ -190,4 +190,4 @@ and/or
 
 **What do Plugins do in Powder Player?**
 
-- Plugins provide content by giving feed and/or search web page patterns for Powder to parse in order to match the links found on it to either [youtube-dl supported websites](https://rg3.github.io/youtube-dl/supportedsites.html) or links to sources that Powder provides internally (torrents or video files). Powder creates a playlist from all the sources that it can play from these web page patterns and plays it automatically.
+- Plugins provide content by giving feed and/or search web page patterns for Powder to parse in order to match the links found on it to either [youtube-dl supported websites](https://rg3.github.io/youtube-dl/supportedsites.html) or links to sources that Powder provides internally (torrents or video files). Powder then creates a playlist from all the sources that it can play and starts playback.
