@@ -52,7 +52,7 @@ and/or
 
 - Yes, there is a Speed Limit setting in the Settings Menu.
 
-** Where do I see the files it downloaded from the torrent and other torrent specific data?**
+**Where do I see the files it downloaded from the torrent and other torrent specific data?**
 
 - Right click the player and select "Torrent" > "Torrent Data", this will open the Torrent Dashboard that has all the information regarding the current torrent download.
 
