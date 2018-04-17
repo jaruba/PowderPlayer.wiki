@@ -6,6 +6,7 @@
 - [History](https://github.com/jaruba/PowderPlayer/wiki/Tips-%26-Tricks#history)
 - [Player](https://github.com/jaruba/PowderPlayer/wiki/Tips-%26-Tricks#player)
 - [Casting](https://github.com/jaruba/PowderPlayer/wiki/Tips-%26-Tricks#casting)
+- [Plugins](https://github.com/jaruba/PowderPlayer/wiki/Tips-%26-Tricks#plugins)
 
 ***
 
@@ -176,3 +177,17 @@ and/or
 **I'm having issues connecting to my DLNA capable TV, is there anything I can do?**
 
 - One quick thing you can try is changing the DLNA Finder in the Settings Menu. [Visit this link](https://github.com/jaruba/PowderPlayer/wiki/Cast-Scanners#dlna-only) for more possible solutions.
+
+
+***
+
+
+## Plugins
+
+**Where do I find the Plugins Menu?**
+
+- The button for the Plugins Menu is a Puzzle Piece icon in the upper right corner of the Main Menu.
+
+**What do Plugins do in Powder Player?**
+
+- Plugins provide content by giving feed and/or search web page patterns for Powder to parse in order to match the links found on it to either [youtube-dl supported websites](https://rg3.github.io/youtube-dl/supportedsites.html) or links to sources that Powder provides internally (torrents or video files). Powder creates a playlist from all the sources that it can play from these web page patterns and plays it automatically.
