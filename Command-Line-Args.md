@@ -30,3 +30,4 @@ This will start Powder Player in fullscreen mode, playing a typical ``peerflix``
 
 * ``--agent-background``: Hex value for the color that will be used as the watermark's background (ie: `#000000`, `#ffffff`) *default is `transparent`*
 
+* ``--web-api``: Will start the Web API for remote controlling the player, can be used with `--web-api` to start Web API on a random port, or by adding a port: `--web-api=8231` (to start the API on port `8231`)
