@@ -18,7 +18,11 @@ You can optionally start Powder Player with `--web-api` (a port can also be incl
 
 `/progress` - Get current playback progress (from `0.0` to `1.0`)
 
+`/set_progress` - Supports passing a query string to it, if `value=` is set is set to a Float (between 0.0 and 1.0), it will seek to that position
+
 `/time` - Get current playback time, in milliseconds
+
+`/set_time` - Supports passing a query string to it, if `value=` is set is set to a Integer (between 0 total duration, in milliseconds), it will seek to that time
 
 `/state` - Get current playback state (can be: NothingSpecial, Opening, Buffering, Playing, Paused, Stopped, Ended, Error)
 
