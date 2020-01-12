@@ -2,6 +2,8 @@
 
 If you can't find the device, it is most certainly a network issue. As such, you should try one of these solutions:
 
+- Ensure that you do not have more then one Network active, be it WiFi or Ethernet, disable all other unused Networks, even ones created by Virtual Machines, this is one of the main issues that can cause discovery failures
+
 - Restart Network Adapter (not just the wifi connection) and try again. (restarting Powder and/or the Casting Device may also be needed, but in most cases it won't)
 
 - Restart Router then restart the Casting Device and try again.
