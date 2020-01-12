@@ -24,6 +24,8 @@ You can optionally start Powder Player with `--web-api` (a port can also be incl
 
 `/set_time` - Supports passing a query string to it, if `value=` is set is set to a Integer (between 0 total duration, in milliseconds), it will seek to that time
 
+`/duration` - Get total length (in milliseconds) of the currently playing item, if this value is `-1`, then nothing is playing
+
 `/state` - Get current playback state (can be: NothingSpecial, Opening, Buffering, Playing, Paused, Stopped, Ended, Error)
 
 `/add_playlist` - Supports passing a query string to it, if `url=` is set, it will add that URL to the playlist, if `file=` is set, it will add that file to the playlist
