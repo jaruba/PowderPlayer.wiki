@@ -6,7 +6,7 @@ You can optionally start Powder Player with `--web-api` (a port can also be incl
 
 `/play` - Plays the current media
 
-`/togglePause` - Pause / play the current media
+`/toggle_pause` - Pause / play the current media
 
 `/next` - Start next item in playlist
 
