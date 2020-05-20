@@ -22,7 +22,11 @@ You can optionally start Powder Player with `--web-api` (a port can also be incl
 
 `/time` - Get current playback time, in milliseconds
 
-`/set_time` - Supports passing a query string to it, if `value=` is set is set to a Integer (between 0 total duration, in milliseconds), it will seek to that time
+`/set_time` - Supports passing a query string to it, if `value=` is set is set to a Integer (between 0 and total duration, in milliseconds), it will seek to that time
+
+`/jump_forward` - Supports passing a query string to it, if `value=` is set is set to a Integer (in milliseconds), it will jump forward to that time
+
+`/jump_backward` - Supports passing a query string to it, if `value=` is set is set to a Integer (in milliseconds), it will jump backward to that time
 
 `/duration` - Get total length (in milliseconds) of the currently playing item, if this value is `-1`, then nothing is playing
 
