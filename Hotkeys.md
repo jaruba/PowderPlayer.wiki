@@ -52,7 +52,7 @@ This is the official list of hotkeys for Powder Player.
 
 ``Ctrl`` + ``Arrow Left`` / ``Arrow Right`` : Medium jump (1 minute)
 
-``Arrow Left`` / ``Arrow Right`` : Jump 1.6% of the total video length
+``Arrow Left`` / ``Arrow Right`` : Jump by 20 seconds (the jump time can also be changed in settings under "Arrow Hotkeys Jump", if set to `0` it will disable these hotkeys completely)
 
 ### Playlists and Special Commands
 
