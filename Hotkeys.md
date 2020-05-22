@@ -58,8 +58,6 @@ This is the official list of hotkeys for Powder Player.
 
 ``Ctrl`` + ``L`` : Open playlist menu
 
-``Ctrl`` + ``S`` : Scan server for episodes
-
 ``Ctrl`` + ``H`` : Hide / unhide controls
 
 ``N`` : Play next movie from playlist
