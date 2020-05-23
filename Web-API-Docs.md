@@ -1,3 +1,5 @@
+_Note: There is also a [Node.js module](https://www.npmjs.com/package/powder-remote) that simplifies usage of this Web API._
+
 You can optionally start Powder Player with `--web-api` (a port can also be included `--web-api=8213`) to enable a Web API that allows remote actions.
 
 **All routes support only GET requests.**
